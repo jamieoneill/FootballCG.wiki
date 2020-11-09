@@ -1,5 +1,23 @@
 # Football Game Design Doc 
-*Note: Work in progress. Everything in this document is subject to  ~~and most likely will~~ change
+*Note: Work in progress. Everything in this document is subject to  ~~and most likely will~~ change.
+
+**Table of Contents**
+1. [Card System](#card-system)
+    1. [Cards](#cards)
+    2. [Key Words](#key-words)
+2. [Players](#players)
+3. [Player Abilities](#player-abilities)
+4. [Data](#data)
+    1. [User Data](#user-data)
+    2. [Formation](#formation)
+    3. [Match Data](#match-data)
+5. [The Match](#the-match)
+    1. [The Pitch](#the-pitch)
+    2. [Cell Properties](#cell-properties)
+    3. [Turns](#turns)
+6. [Prototype](#prototype)
+7. [To Be Decided / Ideas](#to-be-decided--ideas)
+8. [TO DO's](#to-dos)
 
 ## Card System 
 ### Deck
@@ -178,7 +196,7 @@ const pitch = {
 };
 ```
 
-### Cell properties
+### Cell Properties
 The cell the player is in will affect the ability of the card played. 
 #### Examples
 * If a user player attempts to shoot and an enemy player is in the same cell their chance for success is reduced.  
