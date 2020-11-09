@@ -1,3 +1,15 @@
+**Table of Contents**
+1. [Attack Cards](#attack-cards)
+    1. [Push Up](#push-up)
+    2. [Short Pass](#short-pass)
+    3. [Shoot](#shoot)
+    4. [Cross](#cross)
+2. [Movement Cards](#movement-cards)
+    1. [Lose Your Man](#Lose-your-man)
+    2. [Tactician](#tactician)
+3. [Manager Cards](#manager-cards)
+    1. [Morale Boost](#morale-boost)
+
 # Attack Cards
 ## Push Up
 ```javascript
@@ -10,7 +22,7 @@ PushUp = new Card(
   []
 )
 ```
-## Short pass
+## Short Pass
 ```javascript
 ShortPass = new Card(
   "Short pass",
@@ -45,7 +57,7 @@ Cross = new Card(
 ```
 
 # Movement Cards
-## Lose your man
+## Lose Your Man
 ```javascript
 LoseYourMan = new Card(
   "Lose your man",
