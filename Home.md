@@ -8,17 +8,17 @@
     3. [Key Words](#key-words)
 2. [Players](#players)
     1. [Player Abilities](#player-abilities)
-4. [Data](#data)
+3. [Data](#data)
     1. [User Data](#user-data)
     2. [Formation](#formation)
     3. [Match Data](#match-data)
-5. [The Match](#the-match)
+4. [The Match](#the-match)
     1. [The Pitch](#the-pitch)
     2. [Cell Properties](#cell-properties)
     3. [Turns](#turns)
-6. [Prototype](#prototype)
-7. [To Be Decided / Ideas](#to-be-decided--ideas)
-8. [TO DO's](#to-dos)
+5. [Prototype](#prototype)
+6. [To Be Decided / Ideas](#to-be-decided--ideas)
+7. [TO DO's](#to-dos)
 
 ## Card System 
 ### Deck
