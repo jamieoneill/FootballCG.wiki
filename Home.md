@@ -45,9 +45,11 @@ PushUp = new Card(
   []
 )
 ```
-[View all Cards here](TODO: link to cards page)
-[View all Abilities here](TODO: link to abilities page)
-[View all Playability Conditions here](TODO: link to playability conditions page)
+[View all Cards here](https://github.com/jamieoneill/FootballCG/wiki/Cards)
+
+[View all Abilities here](https://github.com/jamieoneill/FootballCG/wiki/Abilities)
+
+[View all Playability Conditions here](https://github.com/jamieoneill/FootballCG/wiki/Playability-Conditions)
 
 ### Key Words
 Key words are special text that appear on a card that are updated after a ability has been activated. Currently there is only one keyword but more are expected to be added during development.
@@ -95,8 +97,9 @@ PeleDeBall = new Player(
   engineAbility
 )
 ```
-[View all Players here](TODO: link to players page)
-[View all Player Abilities here](TODO: link to player abilities page)
+[View all Players here](https://github.com/jamieoneill/FootballCG/wiki/Players)
+
+[View all Player Abilities here](https://github.com/jamieoneill/FootballCG/wiki/Player-Abilities)
 
 ## Player Abilities
 A Player Ability is a once per match ability the user can activate during their turn. A player may or may not have an ability assigned to them.
@@ -181,8 +184,14 @@ The cell the player is in will affect the ability of the card played.
 * If a user player attempts to shoot and an enemy player is in the same cell their chance for success is reduced.  
 * If a player attempts to pass to a cell that has an enemy player there is a change that the ball could be intercepted.
 
+### Turns
+At the start of a turn the user will draw 3 cards. The user can choose to play any number of cards if they meet their playability condition is met or even no cards at all. They can also play their Player Ability if it has not been played yet.
+
+Cards are discarded once played but if a card is not played it is retained in the players hand. The player can have a maximum number of 6 cards in their hand at a given time after that no new cards will be drawn.
+
 ## Prototype  
 I am slowly trying to learn unity but until I get comfortable enough with it I can quickly write JavaScript code for demonstration purposes hence this is what I will mostly work on for now and port to unity at later stage.
+
  [View the prototype here](https://jamieoneill.github.io/FootballCG/)
 *Only tested in Chrome Version 86.0.4240.183 (Official Build) (64-bit)
 
