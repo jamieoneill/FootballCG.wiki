@@ -3,10 +3,11 @@
 
 **Table of Contents**
 1. [Card System](#card-system)
-    1. [Cards](#cards)
-    2. [Key Words](#key-words)
+    1. [Deck](#deck)
+    2. [Cards](#cards)
+    3. [Key Words](#key-words)
 2. [Players](#players)
-3. [Player Abilities](#player-abilities)
+    1. [Player Abilities](#player-abilities)
 4. [Data](#data)
     1. [User Data](#user-data)
     2. [Formation](#formation)
@@ -117,9 +118,7 @@ PeleDeBall = new Player(
 ```
 [View all Players here](https://github.com/jamieoneill/FootballCG/wiki/Players)
 
-[View all Player Abilities here](https://github.com/jamieoneill/FootballCG/wiki/Player-Abilities)
-
-## Player Abilities
+### Player Abilities
 A Player Ability is a once per match ability the user can activate during their turn. A player may or may not have an ability assigned to them.
 Player Abilities consists of the below properties:
 ```javascript
@@ -146,6 +145,9 @@ engineAbility = new PlayerAbility(
   "self"
 )
 ```
+
+[View all Player Abilities here](https://github.com/jamieoneill/FootballCG/wiki/Player-Abilities)
+
 ## Data
 ### User Data
 User Data will be used to hold the user's players & cards permanently. While the draw, hand and discard arrays will be used during a match play to hold what pile each card is in and is reset at the start of every match.
@@ -215,7 +217,8 @@ I am slowly trying to learn unity but until I get comfortable enough with it I c
 
 ## To Be Decided / Ideas
 * Match progress system - Cup knockout format (i.e. brackets) or traditional league.
-* Obtaining cards/players - transfer windows for players? cards rewarded after each match?
+* Obtaining cards/players - Transfer windows for players? cards rewarded after each match?
+* Initial deck - Set deck to start or have players craft from available.
 * Training - Allow a player to be upgraded once between matches.
 * Random events - Between match's a player might become better/worse or a match. or a new card, etc... think Slay The Spire events meet Football Manager.
 * Fitness - Players have a set fitness level. fitness decreases over a match lowering stats (carries between matches maybe).
