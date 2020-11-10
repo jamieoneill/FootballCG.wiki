@@ -198,6 +198,8 @@ const pitch = {
 };
 ```
 
+![pitch image](https://github.com/jamieoneill/FootballCG/blob/main/documentation/images/pitch.png)
+
 ### Cell Properties
 The cell the player is in will affect the ability of the card played. 
 #### Examples
