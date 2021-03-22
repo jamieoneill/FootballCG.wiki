@@ -212,7 +212,9 @@ At the start of a turn the user will draw 3 cards. The user can choose to play a
 Cards are discarded once played but if a card is not played it is retained in the players hand. The player can have a maximum number of 6 cards in their hand at a given time after that no new cards will be drawn.
 
 ## Prototype  
-I am slowly trying to learn unity but until I get comfortable enough with it I can quickly write JavaScript code for demonstration purposes hence this is what I will mostly work on for now and port to unity at later stage.
+~~I am slowly trying to learn unity but until I get comfortable enough with it I can quickly write JavaScript code for demonstration purposes hence this is what I will mostly work on for now and port to unity at later stage.~~
+
+This will be a HTML5 game.
 
  [View the prototype here](https://jamieoneill.github.io/FootballCG/)
 *Only tested in Chrome Version 86.0.4240.183 (Official Build) (64-bit)
@@ -230,4 +232,4 @@ I am slowly trying to learn unity but until I get comfortable enough with it I c
 ## TO DO's
 * More cards / players / abilities.
 * CPU AI - Has to be done but this will probably take me forever to figure out.
-* Begin Unity development.
+* ~~Begin Unity development.~~
